@@ -1,10 +1,10 @@
 # Current public fantasy-football context
 
-Observed at **2026-11-24T23:03:09.600565+00:00**. Collection health: **degraded**.
+Observed at **2026-12-02T11:50:39.317032+00:00**. Collection health: **degraded**.
 
 Generated evidence, not projections or start/sit advice. Treat as stale after 8 days; recheck player availability immediately before decisions. A fresh download does not prove upstream facts are fresh.
 
-Provider season label: 2026; phase: regular; display week: 11. Confirm actual kickoff dates below; a provider week label does not prove games were played.
+Provider season label: 2026; phase: regular; display week: 13. Confirm actual kickoff dates below; a provider week label does not prove games were played.
 
 ## Source health and provenance
 
@@ -16,7 +16,7 @@ Provider season label: 2026; phase: regular; display week: 11. Confirm actual ki
 | sleeper_add | ok | 25 | https://api.sleeper.app/v1/players/nfl/trending/add?lookback_hours=24&limit=25 |
 | sleeper_drop | ok | 25 | https://api.sleeper.app/v1/players/nfl/trending/drop?lookback_hours=24&limit=25 |
 | nflverse_current_stats | error | — | https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv |
-| nflverse_prior_stats | ok | 610 | https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2025.csv |
+| nflverse_prior_stats | ok | 611 | https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_reg_2025.csv |
 | espn_news | manual_research | — | https://www.espn.com/espn/rss/nfl/news |
 
 A missing or failed dataset is not zero production. No stale source is silently carried forward. Full source hashes and upstream modification headers are in data/latest.json.
@@ -27,22 +27,6 @@ Schedule times are US Eastern, as supplied by nflverse; flex scheduling can chan
 
 | Week | Date | Time ET | Away | Home |
 | --- | --- | --- | --- | --- |
-| 12 | 2026-11-25 | 20:00 | GB | LA |
-| 12 | 2026-11-26 | 13:00 | CHI | DET |
-| 12 | 2026-11-26 | 16:30 | PHI | DAL |
-| 12 | 2026-11-26 | 20:20 | KC | BUF |
-| 12 | 2026-11-27 | 15:00 | DEN | PIT |
-| 12 | 2026-11-29 | 13:00 | NO | CIN |
-| 12 | 2026-11-29 | 13:00 | BAL | HOU |
-| 12 | 2026-11-29 | 13:00 | NYG | IND |
-| 12 | 2026-11-29 | 13:00 | NYJ | MIA |
-| 12 | 2026-11-29 | 13:00 | ATL | MIN |
-| 12 | 2026-11-29 | 13:00 | TEN | JAX |
-| 12 | 2026-11-29 | 16:05 | NE | LAC |
-| 12 | 2026-11-29 | 16:25 | WAS | ARI |
-| 12 | 2026-11-29 | 16:25 | SEA | SF |
-| 12 | 2026-11-29 | 20:20 | LV | CLE |
-| 12 | 2026-11-30 | 20:15 | CAR | TB |
 | 13 | 2026-12-03 | 20:15 | KC | LA |
 | 13 | 2026-12-06 | 13:00 | DET | ATL |
 | 13 | 2026-12-06 | 13:00 | JAX | CHI |
@@ -59,6 +43,22 @@ Schedule times are US Eastern, as supplied by nflverse; flex scheduling can chan
 | 13 | 2026-12-07 | 20:15 | DAL | SEA |
 | 14 | 2026-12-10 | 20:15 | MIN | NE |
 | 14 | 2026-12-13 | 13:00 | TB | BAL |
+| 14 | 2026-12-13 | 13:00 | NO | CAR |
+| 14 | 2026-12-13 | 13:00 | ATL | CLE |
+| 14 | 2026-12-13 | 13:00 | TEN | DET |
+| 14 | 2026-12-13 | 13:00 | CHI | MIA |
+| 14 | 2026-12-13 | 13:00 | DEN | NYJ |
+| 14 | 2026-12-13 | 13:00 | IND | PHI |
+| 14 | 2026-12-13 | 13:00 | HOU | WAS |
+| 14 | 2026-12-13 | 13:00 | KC | CIN |
+| 14 | 2026-12-13 | 16:05 | LAC | LV |
+| 14 | 2026-12-13 | 16:25 | NYG | SEA |
+| 14 | 2026-12-13 | 16:25 | LA | SF |
+| 14 | 2026-12-13 | 20:20 | BUF | GB |
+| 14 | 2026-12-14 | 20:15 | PIT | JAX |
+| 15 | 2026-12-17 | 20:15 | SF | LAC |
+| 15 | 2026-12-19 | 17:00 | SEA | PHI |
+| 15 | 2026-12-19 | 20:20 | CHI | BUF |
 
 ## Aggregate market attention: last 24 hours
 
@@ -68,112 +68,112 @@ Platform-wide adds/drops are research leads, not rankings, roster availability, 
 
 | Player | Position | Team | Count | Provider injury flag |
 | --- | --- | --- | --- | --- |
-| Chris Rodriguez Jr. | RB | JAX | 1063440 | unknown |
-| WAS D/ST | DEF | WAS | 715561 | unknown |
-| Justice Hill | RB | BAL | 419229 | unknown |
-| NYG D/ST | DEF | NYG | 412012 | unknown |
-| Jacory Croskey-Merritt | RB | WAS | 392004 | unknown |
-| Chimere Dike | WR | TEN | 287253 | unknown |
-| CLE D/ST | DEF | CLE | 251552 | unknown |
-| Tyler Higbee | TE | LAR | 233073 | unknown |
-| Konata Mumpfield | WR | LAR | 216423 | unknown |
-| Fernando Mendoza | QB | LV | 213296 | unknown |
-| Ted Hurst III | WR | TB | 205212 | unknown |
-| Jack Bech | WR | LV | 191702 | unknown |
-| Deshaun Watson | QB | CLE | 188400 | unknown |
-| Tai Felton | WR | MIN | 161538 | unknown |
-| Samaje Perine | RB | CIN | 155276 | unknown |
+| Sam Roush | TE | CHI | 2407580 | unknown |
+| Spencer Rattler | QB | NO | 1140528 | unknown |
+| Malachi Fields | WR | NYG | 1109480 | unknown |
+| Shedeur Sanders | QB | CLE | 821304 | unknown |
+| Joe Milton | QB | PHI | 734636 | unknown |
+| Konata Mumpfield | WR | LAR | 461556 | unknown |
+| Chimere Dike | WR | TEN | 459837 | unknown |
+| Jerry Jeudy | WR | CLE | 447210 | unknown |
+| Brandon McManus | K | LAR | 436000 | unknown |
+| Sam Darnold | QB | SEA | 405615 | unknown |
+| AJ Barner | TE | SEA | 353850 | unknown |
+| TB D/ST | DEF | TB | 350070 | unknown |
+| Jacory Croskey-Merritt | RB | WAS | 330444 | unknown |
+| Kyle Pitts Sr. | TE | ATL | 315273 | unknown |
+| Will Shipley | RB | PHI | 283270 | unknown |
 
 ### Trending drops
 
 | Player | Position | Team | Count | Provider injury flag |
 | --- | --- | --- | --- | --- |
-| Michael Mayer | TE | LV | 535230 | unknown |
-| DET D/ST | DEF | DET | 464031 | unknown |
-| Seth McGowan | RB | IND | 396144 | Out |
-| Mark Andrews | TE | BAL | 291060 | unknown |
-| Terrance Ferguson | TE | LAR | 200072 | IR |
-| Xavier Hutchinson | WR | HOU | 182392 | unknown |
-| Pat Bryant | WR | DEN | 180696 | unknown |
-| Elic Ayomanor | WR | TEN | 175392 | unknown |
-| Adonai Mitchell | WR | NYJ | 161480 | unknown |
-| Courtland Sutton | WR | DEN | 150705 | unknown |
-| Ryan Flournoy | WR | DAL | 144456 | unknown |
-| Tank Dell | WR | HOU | 140864 | unknown |
-| Puka Nacua | WR | LAR | 123172 | IR |
-| Bo Nix | QB | DEN | 103494 | unknown |
-| Rachaad White | RB | WAS | 98820 | unknown |
+| Deshaun Watson | QB | CLE | 962920 | IR |
+| Tyler Shough | QB | NO | 959968 | Out |
+| Malik Washington | WR | MIA | 727280 | IR |
+| WAS D/ST | DEF | WAS | 546266 | unknown |
+| JAX D/ST | DEF | JAX | 512562 | unknown |
+| NYG D/ST | DEF | NYG | 446108 | unknown |
+| Ryan Flournoy | WR | DAL | 402104 | unknown |
+| Xavier Hutchinson | WR | HOU | 348978 | unknown |
+| Michael Mayer | TE | LV | 344718 | unknown |
+| Darren Waller | TE | CAR | 337977 | unknown |
+| CLE D/ST | DEF | CLE | 312914 | unknown |
+| Mark Andrews | TE | BAL | 296415 | unknown |
+| Jason Sanders | K | NYJ | 278825 | unknown |
+| Tyler Higbee | TE | LAR | 259686 | Questionable |
+| NE D/ST | DEF | NE | 231945 | unknown |
 
 Null/unknown injury flags do not confirm health; provider team labels can lag transactions.
 
 ## Changes since previous observation
 
-Compared with 2026-11-17T21:47:54.536641+00:00. Changes are provider-field changes, not independently confirmed news; null means unknown, not recovered. New/missing records are not interpreted as signings/releases.
+Compared with 2026-11-24T23:03:09.600565+00:00. Changes are provider-field changes, not independently confirmed news; null means unknown, not recovered. New/missing records are not interpreted as signings/releases.
 
 | Player | Field | Before | After |
 | --- | --- | --- | --- |
-| Kayshon Boutte | injury_status | unknown | Questionable |
-| Adam Randall | status | Inactive | Active |
-| Adam Randall | injury_status | IR | Out |
-| Oronde Gadsden | injury_status | Questionable | unknown |
-| Pierre Strong Jr. | injury_status | Out | unknown |
-| Audric Estime | injury_status | unknown | Out |
-| Noah Gray | injury_status | unknown | Questionable |
-| Robert Henry Jr. | injury_status | unknown | Out |
-| Jauan Jennings | injury_status | Out | unknown |
-| Charlie Jones | team | unknown | NYG |
-| Jaylen Waddle | injury_status | Out | unknown |
-| Brandin Cooks | team | SF | unknown |
-| Brandin Cooks | injury_status | Out | unknown |
-| Daniel Jones | team | IND | unknown |
-| T.J. Hockenson | injury_status | Out | unknown |
-| Miller Moss | team | CHI | unknown |
-| Geno Smith | injury_status | Out | unknown |
-| Ladd McConkey | injury_status | Out | unknown |
-| Ben VanSumeren | status | Active | Inactive |
-| Ben VanSumeren | injury_status | Out | IR |
-| Demarcus Robinson | injury_status | unknown | Out |
-| Isaiah Williams | injury_status | unknown | Out |
-| Brady Boyd | team | unknown | MIA |
-| Justin Herbert | injury_status | unknown | Questionable |
-| Sam LaPorta | injury_status | unknown | Questionable |
-| Britain Covey | injury_status | Out | unknown |
-| Luther Burden III | injury_status | Questionable | unknown |
-| Dontayvion Wicks | status | Active | Inactive |
-| Dontayvion Wicks | injury_status | Out | IR |
-| Joey Aguilar | injury_status | Out | unknown |
-| Baker Mayfield | injury_status | Questionable | unknown |
-| Michael Carter | team | unknown | TEN |
-| Carson Beck | injury_status | unknown | Out |
-| Ronnie Bell | team | unknown | ARI |
-| Gregory Desrosiers Jr. | injury_status | unknown | Out |
-| Roman Wilson | status | Inactive | Active |
-| Roman Wilson | injury_status | IR | unknown |
-| Keaton Mitchell | injury_status | unknown | Questionable |
-| Chris Bell | injury_status | Out | Questionable |
-| Tyreek Hill | injury_status | unknown | Questionable |
-| Easton Stick | injury_status | unknown | Out |
-| Mike Evans | injury_status | Out | unknown |
-| Seth McGowan | injury_status | unknown | Out |
-| Tim Patrick | injury_status | Out | unknown |
-| Cole Payton | injury_status | unknown | Out |
-| Derrick Henry | injury_status | unknown | Questionable |
-| Will Shipley | status | Inactive | Active |
-| Will Shipley | injury_status | IR | Questionable |
-| Saquon Barkley | injury_status | unknown | Questionable |
-| Ian Wheeler | team | unknown | LAC |
-| George Holani | injury_status | Out | IR |
-| Sean McKeon | team | unknown | IND |
-| Sean McKeon | status | Inactive | Active |
-| Sean McKeon | injury_status | Questionable | unknown |
-| Kedon Slovis | team | BAL | unknown |
-| Kedon Slovis | injury_status | Out | unknown |
-| Jacory Croskey-Merritt | status | Inactive | Active |
-| Jacory Croskey-Merritt | injury_status | IR | unknown |
-| Isaiah Hodgins | team | PIT | unknown |
-| CJ Donaldson | injury_status | Out | unknown |
+| Parker Washington | injury_status | unknown | Questionable |
+| Jaleel McLaughlin | team | CLE | LAC |
+| Behren Morton | injury_status | Out | unknown |
+| LaJohntay Wester | team | BAL | NYG |
+| Ke'Shawn Williams | team | CIN | ARI |
+| Drew Lock | status | Active | Inactive |
+| Drew Lock | injury_status | unknown | IR |
+| Audric Estime | injury_status | Out | unknown |
+| Antonio Williams | injury_status | unknown | Doubtful |
+| Noah Gray | injury_status | Questionable | unknown |
+| Colston Loveland | injury_status | unknown | Out |
+| Jahan Dotson | injury_status | unknown | Questionable |
+| Robert Henry Jr. | injury_status | Out | unknown |
+| Jauan Jennings | team | MIN | unknown |
+| Malik Washington | status | Active | Inactive |
+| Malik Washington | injury_status | unknown | IR |
+| Sam Darnold | injury_status | Out | unknown |
+| Andy Dalton | injury_status | Out | unknown |
+| Jason Brownlee | team | TEN | unknown |
+| CJ Williams | injury_status | Out | unknown |
+| Kimani Vidal | injury_status | unknown | Doubtful |
+| Brenen Thompson | injury_status | Out | Questionable |
+| Justin Joly | injury_status | Out | unknown |
+| Brandin Cooks | team | unknown | SF |
+| Daniel Jones | team | unknown | ATL |
+| Tua Tagovailoa | team | ATL | unknown |
+| Zach Wilson | injury_status | Out | unknown |
+| Sam Ehlinger | injury_status | Out | unknown |
+| Cooper Rush | team | TB | unknown |
+| Athan Kaliakmanis | injury_status | Out | unknown |
+| Jake Ferguson | injury_status | Out | Questionable |
+| Demarcus Robinson | injury_status | Out | unknown |
+| Isaiah Williams | injury_status | Out | unknown |
+| Tee Higgins | injury_status | unknown | Questionable |
+| Sam LaPorta | injury_status | Questionable | unknown |
+| Cameron Ross | team | unknown | KC |
+| Case Keenum | injury_status | Out | unknown |
+| Aaron Rodgers | team | PIT | unknown |
+| Deebo Samuel Sr. | injury_status | unknown | Questionable |
+| Brenton Strange | injury_status | unknown | Questionable |
+| Tyler Shough | status | Active | Inactive |
+| Tyler Shough | injury_status | unknown | Out |
+| Christian Watson | injury_status | unknown | Questionable |
+| Carson Beck | injury_status | Out | Questionable |
+| Tyler Higbee | injury_status | unknown | Questionable |
+| Craig Reynolds | team | WAS | unknown |
+| Gregory Desrosiers Jr. | injury_status | Out | unknown |
+| Luke McCaffrey | injury_status | unknown | Questionable |
+| Treylon Burks | injury_status | unknown | Questionable |
+| Chris Bell | injury_status | Questionable | unknown |
+| Tyler Badie | status | Inactive | Active |
+| Tyler Badie | injury_status | IR | unknown |
+| Lil'Jordan Humphrey | injury_status | Out | unknown |
+| Woody Marks | injury_status | Out | unknown |
+| Haynes King | injury_status | Out | unknown |
+| Easton Stick | injury_status | Out | unknown |
+| Eli Heidenreich | injury_status | Out | unknown |
+| Cole Payton | injury_status | Out | unknown |
+| Derrick Henry | injury_status | Questionable | unknown |
+| Andrei Iosivas | status | Inactive | Active |
 
-120 field changes total; complete list in data/latest.json. No causal explanation is inferred.
+156 field changes total; complete list in data/latest.json. No causal explanation is inferred.
 
 ## Current-season production
 
