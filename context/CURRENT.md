@@ -1,6 +1,6 @@
 # Current public fantasy-football context
 
-Observed at **2026-12-02T11:50:39.317032+00:00**. Collection health: **degraded**.
+Observed at **2026-12-09T00:08:12.287428+00:00**. Collection health: **degraded**.
 
 Generated evidence, not projections or start/sit advice. Treat as stale after 8 days; recheck player availability immediately before decisions. A fresh download does not prove upstream facts are fresh.
 
@@ -27,20 +27,6 @@ Schedule times are US Eastern, as supplied by nflverse; flex scheduling can chan
 
 | Week | Date | Time ET | Away | Home |
 | --- | --- | --- | --- | --- |
-| 13 | 2026-12-03 | 20:15 | KC | LA |
-| 13 | 2026-12-06 | 13:00 | DET | ATL |
-| 13 | 2026-12-06 | 13:00 | JAX | CHI |
-| 13 | 2026-12-06 | 13:00 | CIN | CLE |
-| 13 | 2026-12-06 | 13:00 | GB | NO |
-| 13 | 2026-12-06 | 13:00 | SF | NYG |
-| 13 | 2026-12-06 | 13:00 | LAC | TB |
-| 13 | 2026-12-06 | 13:00 | WAS | TEN |
-| 13 | 2026-12-06 | 16:05 | PHI | ARI |
-| 13 | 2026-12-06 | 16:05 | MIA | DEN |
-| 13 | 2026-12-06 | 16:25 | CAR | MIN |
-| 13 | 2026-12-06 | 16:25 | BUF | NE |
-| 13 | 2026-12-06 | 20:20 | HOU | PIT |
-| 13 | 2026-12-07 | 20:15 | DAL | SEA |
 | 14 | 2026-12-10 | 20:15 | MIN | NE |
 | 14 | 2026-12-13 | 13:00 | TB | BAL |
 | 14 | 2026-12-13 | 13:00 | NO | CAR |
@@ -59,6 +45,20 @@ Schedule times are US Eastern, as supplied by nflverse; flex scheduling can chan
 | 15 | 2026-12-17 | 20:15 | SF | LAC |
 | 15 | 2026-12-19 | 17:00 | SEA | PHI |
 | 15 | 2026-12-19 | 20:20 | CHI | BUF |
+| 15 | 2026-12-20 | 13:00 | CIN | CAR |
+| 15 | 2026-12-20 | 13:00 | MIA | GB |
+| 15 | 2026-12-20 | 13:00 | JAX | HOU |
+| 15 | 2026-12-20 | 13:00 | CLE | NYG |
+| 15 | 2026-12-20 | 13:00 | BAL | PIT |
+| 15 | 2026-12-20 | 13:00 | NO | TB |
+| 15 | 2026-12-20 | 13:00 | IND | TEN |
+| 15 | 2026-12-20 | 13:00 | ATL | WAS |
+| 15 | 2026-12-20 | 16:05 | NYJ | ARI |
+| 15 | 2026-12-20 | 16:25 | DAL | LA |
+| 15 | 2026-12-20 | 16:25 | DEN | LV |
+| 15 | 2026-12-20 | 20:20 | DET | MIN |
+| 15 | 2026-12-21 | 20:15 | NE | KC |
+| 16 | 2026-12-24 | 20:15 | HOU | PHI |
 
 ## Aggregate market attention: last 24 hours
 
@@ -68,112 +68,112 @@ Platform-wide adds/drops are research leads, not rankings, roster availability, 
 
 | Player | Position | Team | Count | Provider injury flag |
 | --- | --- | --- | --- | --- |
-| Sam Roush | TE | CHI | 2407580 | unknown |
-| Spencer Rattler | QB | NO | 1140528 | unknown |
-| Malachi Fields | WR | NYG | 1109480 | unknown |
-| Shedeur Sanders | QB | CLE | 821304 | unknown |
-| Joe Milton | QB | PHI | 734636 | unknown |
-| Konata Mumpfield | WR | LAR | 461556 | unknown |
-| Chimere Dike | WR | TEN | 459837 | unknown |
-| Jerry Jeudy | WR | CLE | 447210 | unknown |
-| Brandon McManus | K | LAR | 436000 | unknown |
-| Sam Darnold | QB | SEA | 405615 | unknown |
-| AJ Barner | TE | SEA | 353850 | unknown |
-| TB D/ST | DEF | TB | 350070 | unknown |
-| Jacory Croskey-Merritt | RB | WAS | 330444 | unknown |
-| Kyle Pitts Sr. | TE | ATL | 315273 | unknown |
-| Will Shipley | RB | PHI | 283270 | unknown |
+| Pat Bryant | WR | DEN | 1475280 | unknown |
+| Sione Vaki | RB | DET | 1434160 | unknown |
+| CLE D/ST | DEF | CLE | 987273 | unknown |
+| Shedeur Sanders | QB | CLE | 545264 | unknown |
+| Matt Gay | K | LV | 406385 | unknown |
+| Emanuel Wilson | RB | SEA | 339273 | unknown |
+| Audric Estime | RB | NO | 336117 | unknown |
+| Darren Waller | TE | CAR | 334683 | unknown |
+| Fernando Mendoza | QB | LV | 288752 | unknown |
+| Isiah Pacheco | RB | DET | 225072 | IR |
+| LV D/ST | DEF | LV | 214320 | unknown |
+| AJ Barner | TE | SEA | 178788 | unknown |
+| CHI D/ST | DEF | CHI | 155160 | unknown |
+| Eli Raridon | TE | NE | 143185 | unknown |
+| SEA D/ST | DEF | SEA | 122972 | unknown |
 
 ### Trending drops
 
 | Player | Position | Team | Count | Provider injury flag |
 | --- | --- | --- | --- | --- |
-| Deshaun Watson | QB | CLE | 962920 | IR |
-| Tyler Shough | QB | NO | 959968 | Out |
-| Malik Washington | WR | MIA | 727280 | IR |
-| WAS D/ST | DEF | WAS | 546266 | unknown |
-| JAX D/ST | DEF | JAX | 512562 | unknown |
-| NYG D/ST | DEF | NYG | 446108 | unknown |
-| Ryan Flournoy | WR | DAL | 402104 | unknown |
-| Xavier Hutchinson | WR | HOU | 348978 | unknown |
-| Michael Mayer | TE | LV | 344718 | unknown |
-| Darren Waller | TE | CAR | 337977 | unknown |
-| CLE D/ST | DEF | CLE | 312914 | unknown |
-| Mark Andrews | TE | BAL | 296415 | unknown |
-| Jason Sanders | K | NYJ | 278825 | unknown |
-| Tyler Higbee | TE | LAR | 259686 | Questionable |
-| NE D/ST | DEF | NE | 231945 | unknown |
+| Chris Rodriguez Jr. | RB | JAX | 500427 | unknown |
+| Sam Roush | TE | CHI | 432054 | unknown |
+| Devin Singletary | RB | NYG | 428364 | unknown |
+| WAS D/ST | DEF | WAS | 351449 | unknown |
+| Sean Tucker | RB | TB | 265626 | unknown |
+| Brandon McManus | K | LAR | 217168 | unknown |
+| Jadarian Price | RB | SEA | 213111 | Out |
+| Chimere Dike | WR | TEN | 207684 | IR |
+| Malachi Fields | WR | NYG | 181255 | unknown |
+| Brandon Aubrey | K | DAL | 167594 | unknown |
+| Sam Darnold | QB | SEA | 167061 | unknown |
+| Ryan Flournoy | WR | DAL | 162296 | unknown |
+| TB D/ST | DEF | TB | 158305 | unknown |
+| Cooper Kupp | WR | SEA | 149082 | unknown |
+| Joe Milton | QB | PHI | 140804 | unknown |
 
 Null/unknown injury flags do not confirm health; provider team labels can lag transactions.
 
 ## Changes since previous observation
 
-Compared with 2026-11-24T23:03:09.600565+00:00. Changes are provider-field changes, not independently confirmed news; null means unknown, not recovered. New/missing records are not interpreted as signings/releases.
+Compared with 2026-12-02T11:50:39.317032+00:00. Changes are provider-field changes, not independently confirmed news; null means unknown, not recovered. New/missing records are not interpreted as signings/releases.
 
 | Player | Field | Before | After |
 | --- | --- | --- | --- |
-| Parker Washington | injury_status | unknown | Questionable |
-| Jaleel McLaughlin | team | CLE | LAC |
-| Behren Morton | injury_status | Out | unknown |
-| LaJohntay Wester | team | BAL | NYG |
-| Ke'Shawn Williams | team | CIN | ARI |
-| Drew Lock | status | Active | Inactive |
-| Drew Lock | injury_status | unknown | IR |
-| Audric Estime | injury_status | Out | unknown |
-| Antonio Williams | injury_status | unknown | Doubtful |
-| Noah Gray | injury_status | Questionable | unknown |
-| Colston Loveland | injury_status | unknown | Out |
-| Jahan Dotson | injury_status | unknown | Questionable |
-| Robert Henry Jr. | injury_status | Out | unknown |
-| Jauan Jennings | team | MIN | unknown |
-| Malik Washington | status | Active | Inactive |
-| Malik Washington | injury_status | unknown | IR |
-| Sam Darnold | injury_status | Out | unknown |
-| Andy Dalton | injury_status | Out | unknown |
-| Jason Brownlee | team | TEN | unknown |
-| CJ Williams | injury_status | Out | unknown |
-| Kimani Vidal | injury_status | unknown | Doubtful |
-| Brenen Thompson | injury_status | Out | Questionable |
-| Justin Joly | injury_status | Out | unknown |
-| Brandin Cooks | team | unknown | SF |
-| Daniel Jones | team | unknown | ATL |
-| Tua Tagovailoa | team | ATL | unknown |
-| Zach Wilson | injury_status | Out | unknown |
-| Sam Ehlinger | injury_status | Out | unknown |
-| Cooper Rush | team | TB | unknown |
-| Athan Kaliakmanis | injury_status | Out | unknown |
-| Jake Ferguson | injury_status | Out | Questionable |
-| Demarcus Robinson | injury_status | Out | unknown |
-| Isaiah Williams | injury_status | Out | unknown |
-| Tee Higgins | injury_status | unknown | Questionable |
-| Sam LaPorta | injury_status | Questionable | unknown |
-| Cameron Ross | team | unknown | KC |
-| Case Keenum | injury_status | Out | unknown |
-| Aaron Rodgers | team | PIT | unknown |
-| Deebo Samuel Sr. | injury_status | unknown | Questionable |
-| Brenton Strange | injury_status | unknown | Questionable |
-| Tyler Shough | status | Active | Inactive |
-| Tyler Shough | injury_status | unknown | Out |
-| Christian Watson | injury_status | unknown | Questionable |
-| Carson Beck | injury_status | Out | Questionable |
-| Tyler Higbee | injury_status | unknown | Questionable |
-| Craig Reynolds | team | WAS | unknown |
-| Gregory Desrosiers Jr. | injury_status | Out | unknown |
-| Luke McCaffrey | injury_status | unknown | Questionable |
-| Treylon Burks | injury_status | unknown | Questionable |
-| Chris Bell | injury_status | Questionable | unknown |
-| Tyler Badie | status | Inactive | Active |
-| Tyler Badie | injury_status | IR | unknown |
-| Lil'Jordan Humphrey | injury_status | Out | unknown |
-| Woody Marks | injury_status | Out | unknown |
-| Haynes King | injury_status | Out | unknown |
-| Easton Stick | injury_status | Out | unknown |
-| Eli Heidenreich | injury_status | Out | unknown |
-| Cole Payton | injury_status | Out | unknown |
-| Derrick Henry | injury_status | Questionable | unknown |
-| Andrei Iosivas | status | Inactive | Active |
+| Parker Washington | injury_status | Questionable | Out |
+| CeeDee Lamb | injury_status | unknown | Questionable |
+| Kayshon Boutte | injury_status | Questionable | Out |
+| Jaleel McLaughlin | injury_status | unknown | Out |
+| LaJohntay Wester | injury_status | unknown | Out |
+| Antonio Williams | injury_status | Doubtful | Out |
+| Matthew Stafford | injury_status | unknown | Questionable |
+| Jahan Dotson | injury_status | Questionable | Out |
+| Robert Henry Jr. | injury_status | unknown | Out |
+| Kimani Vidal | injury_status | Doubtful | Out |
+| Harrison Butker | injury_status | unknown | Out |
+| Brenen Thompson | status | Active | Inactive |
+| Brenen Thompson | injury_status | Questionable | IR |
+| Justin Joly | injury_status | unknown | Out |
+| Austin Reed | team | unknown | BAL |
+| Elijah Mitchell | team | PHI | unknown |
+| Jake Browning | injury_status | unknown | Out |
+| Sam Ehlinger | injury_status | unknown | Out |
+| Chris Godwin Jr. | injury_status | unknown | Questionable |
+| Athan Kaliakmanis | injury_status | unknown | Out |
+| Jake Ferguson | injury_status | Questionable | Out |
+| Dyami Brown | status | Inactive | Active |
+| Dyami Brown | injury_status | IR | unknown |
+| Justin Herbert | injury_status | Questionable | unknown |
+| Tee Higgins | injury_status | Questionable | Out |
+| DeMario Douglas | injury_status | unknown | Questionable |
+| Case Keenum | injury_status | unknown | Out |
+| Joey Aguilar | injury_status | unknown | Out |
+| Jalen McMillan | status | Inactive | Active |
+| Jalen McMillan | injury_status | IR | unknown |
+| RJ Maryland | injury_status | Questionable | unknown |
+| Dalevon Campbell | injury_status | Questionable | unknown |
+| Deebo Samuel Sr. | injury_status | Questionable | Out |
+| Brenton Strange | injury_status | Questionable | Out |
+| Tyler Shough | status | Inactive | Active |
+| Christian Watson | injury_status | Questionable | unknown |
+| Carson Beck | injury_status | Questionable | Out |
+| Tyler Higbee | injury_status | Questionable | unknown |
+| Craig Reynolds | team | unknown | TB |
+| Luke McCaffrey | injury_status | Questionable | Out |
+| Rico Dowdle | injury_status | unknown | Out |
+| Treylon Burks | injury_status | Questionable | unknown |
+| Theo Johnson | injury_status | unknown | Out |
+| Keaton Mitchell | injury_status | Questionable | unknown |
+| Lil'Jordan Humphrey | injury_status | unknown | Out |
+| Haynes King | injury_status | unknown | Out |
+| Easton Stick | injury_status | unknown | Out |
+| Jimmy Horn Jr. | injury_status | unknown | Out |
+| RJ Harvey | status | Inactive | Active |
+| RJ Harvey | injury_status | IR | unknown |
+| Eli Heidenreich | injury_status | unknown | Out |
+| Dayton Wade | team | unknown | MIN |
+| Cole Payton | injury_status | unknown | Out |
+| Devin Duvernay | team | ARI | BAL |
+| Malachi Corley | injury_status | Questionable | Out |
+| Chimere Dike | status | Active | Inactive |
+| Chimere Dike | injury_status | unknown | IR |
+| Saquon Barkley | injury_status | Questionable | unknown |
+| Jadarian Price | injury_status | unknown | Out |
+| Harrison Wallace III | injury_status | Questionable | unknown |
 
-156 field changes total; complete list in data/latest.json. No causal explanation is inferred.
+152 field changes total; complete list in data/latest.json. No causal explanation is inferred.
 
 ## Current-season production
 
